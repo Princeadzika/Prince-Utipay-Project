@@ -1,0 +1,84 @@
+/* UtiPay theme tokens (shared across views) */
+:root {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --text: #222222;
+  --muted: #6b6b6b;
+  --border: #e6e6e6;
+  --accent: #E50914;
+  --accent-hover: #b8070f;
+  --outline: #222222;
+  --shadow: 0 24px 60px -40px rgba(15,23,42,0.45);
+  --input-shadow: 0 0 0 3px rgba(229, 9, 20, 0.12);
+
+  /* Aliases used by Payments pages */
+  --panel-bg: var(--surface);
+}
+
+/* Support both html.dark-theme and body.dark-theme so all pages are covered */
+html.dark-theme,
+body.dark-theme {
+  --bg: #0b0b0b;
+  --surface: #1a1a1a;
+  --text: #e5e7eb;
+  --muted: #9aa0a6;
+  --border: #333333;
+  --accent: #E50914;
+  --accent-hover: #ff3b45;
+  --outline: #e5e7eb;
+  --shadow: 0 26px 64px -34px rgba(0,0,0,0.9);
+  --input-shadow: 0 0 0 3px rgba(229, 9, 20, 0.16);
+
+  /* Aliases */
+  --panel-bg: var(--surface);
+}
+
+/* Common form control adjustments in dark theme */
+html.dark-theme input[type="text"],
+html.dark-theme input[type="email"],
+html.dark-theme input[type="password"],
+html.dark-theme select,
+html.dark-theme textarea,
+body.dark-theme input[type="text"],
+body.dark-theme input[type="email"],
+body.dark-theme input[type="password"],
+body.dark-theme select,
+body.dark-theme textarea {
+  color: var(--text);
+  border-color: var(--border);
+  caret-color: var(--text);
+}
+
+html.dark-theme input::placeholder,
+html.dark-theme textarea::placeholder,
+body.dark-theme input::placeholder,
+body.dark-theme textarea::placeholder {
+  color: var(--muted);
+}
+
+/* Ensure dark backgrounds where pages haven't overridden */
+html.dark-theme select,
+html.dark-theme textarea,
+body.dark-theme select,
+body.dark-theme textarea {
+  background: #1f1f1f;
+}
+
+/* Focus ring parity with inputs */
+html.dark-theme input:focus,
+html.dark-theme select:focus,
+html.dark-theme textarea:focus,
+body.dark-theme input:focus,
+body.dark-theme select:focus,
+body.dark-theme textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: var(--input-shadow);
+}
+
+/* Dropdown option palette in dark mode */
+html.dark-theme select option,
+body.dark-theme select option {
+  background: #1a1a1a;
+  color: #eee;
+}
